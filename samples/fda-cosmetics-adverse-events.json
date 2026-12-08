@@ -1,0 +1,26 @@
+[
+  {
+    "recordId": "24648569",
+    "reportNumber": "24648569",
+    "reportType": "Expedited (15-Day)",
+    "initialReceivedDate": "2024-07-25",
+    "latestReceivedDate": "2024-07-25",
+    "eventDate": "02-Jun-87",
+    "suspectProducts": [
+      "Johnsons Baby Powder Unspecified"
+    ],
+    "concomitantProducts": [],
+    "primarySuspectProduct": "Johnsons Baby Powder Unspecified",
+    "reactions": [
+      "Ovarian Cancer"
+    ],
+    "outcomes": [
+      "Other Serious or Important Medical Event"
+    ],
+    "patientAge": "22 Year(s)",
+    "patientGender": "Female",
+    "meddraVersion": "28",
+    "sourceUrl": "https://api.fda.gov/cosmetic/event.json?search=report_number:%2224648569%22",
+    "scrapedAt": "2026-12-08T04:25:00Z"
+  }
+]

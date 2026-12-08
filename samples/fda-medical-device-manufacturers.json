@@ -1,0 +1,235 @@
+[
+  {
+    "recordId": "3022866893",
+    "registrationNumber": "3022866893",
+    "feiNumber": "3022866893",
+    "manufacturerName": "Multiphze, LLC",
+    "ownerOperatorFirmName": "Multiphze, LLC",
+    "ownerOperatorNumber": "10085258",
+    "statusCode": "1",
+    "regExpiryYear": "2026",
+    "initialImporterFlag": "N",
+    "establishmentTypes": [
+      "Develop Specifications But Do Not Manufacture At This Facility",
+      "Complaint File Establishment per 21 CFR 820.198"
+    ],
+    "countryCode": "US",
+    "stateCode": "CA",
+    "city": "Los Angeles",
+    "postalCode": "90036",
+    "address": "618 N. Sycamore Avenue",
+    "businessPhone": "1-805-2653924-x",
+    "usAgentBusinessName": null,
+    "usAgentPhone": null,
+    "usAgentEmail": null,
+    "proprietaryNames": [
+      "Multiphze Enclosed Bladder Irrigation System - includes urinary drainage bag and drape"
+    ],
+    "deviceNames": [
+      "Collector, Urine, (And Accessories) For Indwelling Catheter"
+    ],
+    "productCodes": [
+      "KNX"
+    ],
+    "deviceClasses": [
+      "2"
+    ],
+    "medicalSpecialties": [
+      "Gastroenterology, Urology"
+    ],
+    "regulationNumbers": [
+      "876.5250"
+    ],
+    "kNumbers": [],
+    "pmaNumbers": [],
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?start_search=1&RegNum=3022866893",
+    "scrapedAt": "2026-12-07T15:35:18Z"
+  },
+  {
+    "recordId": "1319639",
+    "registrationNumber": "1319639",
+    "feiNumber": "1000138054",
+    "manufacturerName": "Sterigenics U.S., LLC",
+    "ownerOperatorFirmName": "Sotera Health LLC",
+    "ownerOperatorNumber": "10029425",
+    "statusCode": "1",
+    "regExpiryYear": "2027",
+    "initialImporterFlag": "N",
+    "establishmentTypes": [
+      "Sterilize Medical Device for Another Party (Contract Sterilizer)"
+    ],
+    "countryCode": "US",
+    "stateCode": "NY",
+    "city": "Queensbury",
+    "postalCode": "12804",
+    "address": "84 Park Rd",
+    "businessPhone": "x-630-9281700-x",
+    "usAgentBusinessName": null,
+    "usAgentPhone": null,
+    "usAgentEmail": null,
+    "proprietaryNames": [
+      "AngioVac Cannula"
+    ],
+    "deviceNames": [
+      "Catheter, Cannula And Tubing, Vascular, Cardiopulmonary Bypass"
+    ],
+    "productCodes": [
+      "DWF"
+    ],
+    "deviceClasses": [
+      "2"
+    ],
+    "medicalSpecialties": [
+      "Cardiovascular"
+    ],
+    "regulationNumbers": [
+      "870.4210"
+    ],
+    "kNumbers": [],
+    "pmaNumbers": [],
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?start_search=1&RegNum=1000138054",
+    "scrapedAt": "2026-12-07T15:35:18Z"
+  },
+  {
+    "recordId": "2024168",
+    "registrationNumber": "2024168",
+    "feiNumber": "2024168",
+    "manufacturerName": "ABBOTT VASCULAR",
+    "ownerOperatorFirmName": "ABBOTT LABORATORIES",
+    "ownerOperatorNumber": "1415939",
+    "statusCode": "1",
+    "regExpiryYear": "2026",
+    "initialImporterFlag": "Y",
+    "establishmentTypes": [
+      "Complaint File Establishment per 21 CFR 820.198"
+    ],
+    "countryCode": "US",
+    "stateCode": "CA",
+    "city": "Temecula",
+    "postalCode": "92591",
+    "address": "26531 YNEZ RD.",
+    "businessPhone": null,
+    "usAgentBusinessName": null,
+    "usAgentPhone": null,
+    "usAgentEmail": null,
+    "proprietaryNames": [
+      "Hi-Torque Connect Guide Wire"
+    ],
+    "deviceNames": [
+      "Wire, Guide, Catheter"
+    ],
+    "productCodes": [
+      "DQX"
+    ],
+    "deviceClasses": [
+      "2"
+    ],
+    "medicalSpecialties": [
+      "Cardiovascular"
+    ],
+    "regulationNumbers": [
+      "870.1330"
+    ],
+    "kNumbers": [
+      "K112381"
+    ],
+    "pmaNumbers": [],
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?start_search=1&RegNum=2024168",
+    "scrapedAt": "2026-12-07T15:35:18Z"
+  },
+  {
+    "recordId": "3045042524",
+    "registrationNumber": "3045042524",
+    "feiNumber": "3045042524",
+    "manufacturerName": "LeMaitre Vascular Inc.",
+    "ownerOperatorFirmName": "LEMAITRE VASCULAR, INC.",
+    "ownerOperatorNumber": "1220948",
+    "statusCode": "1",
+    "regExpiryYear": "2027",
+    "initialImporterFlag": "N",
+    "establishmentTypes": [
+      "Manufacture Medical Device"
+    ],
+    "countryCode": "US",
+    "stateCode": "MA",
+    "city": "Billerica",
+    "postalCode": "01821",
+    "address": "47 Dunham Rd",
+    "businessPhone": "x-781-8647247-x",
+    "usAgentBusinessName": null,
+    "usAgentPhone": null,
+    "usAgentEmail": null,
+    "proprietaryNames": [
+      "F3 carotid shunts"
+    ],
+    "deviceNames": [
+      "Catheter, Intravascular Occluding, Temporary"
+    ],
+    "productCodes": [
+      "MJN"
+    ],
+    "deviceClasses": [
+      "2"
+    ],
+    "medicalSpecialties": [
+      "Cardiovascular"
+    ],
+    "regulationNumbers": [
+      "870.4450"
+    ],
+    "kNumbers": [
+      "K182916"
+    ],
+    "pmaNumbers": [],
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?start_search=1&RegNum=3045042524",
+    "scrapedAt": "2026-12-07T15:35:18Z"
+  },
+  {
+    "recordId": "2124215",
+    "registrationNumber": "2124215",
+    "feiNumber": "2124215",
+    "manufacturerName": "Boston Scientific Corporation",
+    "ownerOperatorFirmName": "Boston Scientific Corporation",
+    "ownerOperatorNumber": "9912058",
+    "statusCode": "1",
+    "regExpiryYear": "2027",
+    "initialImporterFlag": "Y",
+    "establishmentTypes": [
+      "Complaint File Establishment per 21 CFR 820.198"
+    ],
+    "countryCode": "US",
+    "stateCode": "MN",
+    "city": "Saint Paul",
+    "postalCode": "55112",
+    "address": "4100 Hamline Ave N",
+    "businessPhone": null,
+    "usAgentBusinessName": null,
+    "usAgentPhone": null,
+    "usAgentEmail": null,
+    "proprietaryNames": [],
+    "deviceNames": [
+      "Dilator, Urethral",
+      "Dilator, Catheter, Ureteral"
+    ],
+    "productCodes": [
+      "KOE",
+      "EZN"
+    ],
+    "deviceClasses": [
+      "2"
+    ],
+    "medicalSpecialties": [
+      "Gastroenterology, Urology"
+    ],
+    "regulationNumbers": [
+      "876.5520",
+      "876.5470"
+    ],
+    "kNumbers": [
+      "K130804"
+    ],
+    "pmaNumbers": [],
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm?start_search=1&RegNum=2124215",
+    "scrapedAt": "2026-12-07T15:35:18Z"
+  }
+]

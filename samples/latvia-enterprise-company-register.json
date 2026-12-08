@@ -1,0 +1,19 @@
+[
+  {
+    "recordId": "40203688461",
+    "registrationCode": "40203688461",
+    "companyName": "SIA L Systems",
+    "shortName": "L Systems",
+    "sepaIdentifier": "LV42ZZZ40203688461",
+    "entityTypeCode": "SIA",
+    "entityTypeName": "Sabiedrība ar ierobežotu atbildību",
+    "registerName": "Komercreģistrs",
+    "dateRegistered": "2025-10-14",
+    "dateTerminated": null,
+    "isActive": true,
+    "address": "Rīga, Kaivas iela 29 k-4 - 122",
+    "postalCode": "LV-1021",
+    "sourceUrl": "https://info.ur.gov.lv/#/data-search?q=40203688461",
+    "scrapedAt": "2026-12-08T03:51:44Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "recordId": "rpo:192665",
+    "rpoId": 192665,
+    "ico": "36235121",
+    "companyName": "ZORA CENTRUM BRATISLAVA, s.r.o.",
+    "formerNames": [],
+    "legalForm": "Spoločnosť s ručením obmedzeným",
+    "dateEstablished": "1999-12-27",
+    "dateTerminated": null,
+    "isActive": true,
+    "fullAddress": "Vajnorská 98G, 83104 Bratislava, Slovenská republika",
+    "municipality": "Bratislava",
+    "postalCode": "83104",
+    "country": "Slovenská republika",
+    "registeredCapital": "750,348.54 EUR",
+    "statutoryDirectors": [
+      "Mgr. Zora Czoborová (Konateľ)"
+    ],
+    "shareholders": [
+      "Mgr. Zora Czoborová (Spoločník v.o.s. / s.r.o.)"
+    ],
+    "economicActivities": [
+      "nákup a predaj nehnuteľností",
+      "prenájom nehnuteľností vrátane bytového hospodárstva",
+      "prenájom hnuteľných vecí",
+      "kúpa tovaru za účelom jeho predaja konečnému spotrebiteľovi (maloobchod) v rozsahu voľnej živnosti",
+      "kúpa tovaru za účelom jeho predaja iným prevádzkovateľom živnosti (veľkoobchod) v rozsahu voľnej živnosti"
+    ],
+    "lastModifiedDate": "2026-11-11",
+    "sourceUrl": "https://api.statistics.sk/rpo/v1/entity/192665",
+    "scrapedAt": "2026-12-08T03:53:01Z"
+  }
+]

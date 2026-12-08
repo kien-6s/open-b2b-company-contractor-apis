@@ -1,0 +1,43 @@
+[
+  {
+    "recordId": "00177041",
+    "ico": "00177041",
+    "companyName": "Škoda Auto a.s.",
+    "vatId": "CZ00177041",
+    "isVatPayer": true,
+    "hasInsolvencyRecord": false,
+    "legalFormCode": "121",
+    "legalFormName": "a.s. — Joint-Stock Company (Akciová společnost)",
+    "dateEstablished": "1990-11-20",
+    "dateTerminated": null,
+    "isActive": true,
+    "fullAddress": "tř. Václava Klementa 869, Mladá Boleslav II, 29301 Mladá Boleslav",
+    "city": "Mladá Boleslav",
+    "region": "Středočeský kraj",
+    "postalCode": "29301",
+    "countryCode": "CZ",
+    "naceCodes": [
+      "70200",
+      "471",
+      "77110",
+      "93290",
+      "47740",
+      "8532",
+      "86220",
+      "74300",
+      "8540",
+      "29100",
+      "69200",
+      "72100",
+      "95310",
+      "256",
+      "00",
+      "25400",
+      "25510",
+      "24"
+    ],
+    "courtFileReference": "B 332/MSPH",
+    "sourceUrl": "https://ares.gov.cz/ekonomicke-subjekty?ico=00177041",
+    "scrapedAt": "2026-12-08T03:47:28Z"
+  }
+]

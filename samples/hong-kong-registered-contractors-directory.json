@@ -1,0 +1,23 @@
+[
+  {
+    "recordId": "electrical:000009",
+    "contractorType": "Electrical",
+    "registrationNumber": "000009",
+    "englishName": "SUCCESS ELECTRICAL AND MACHINERY ENGINEERING COMPANY",
+    "chineseName": "成發電機機械工程公司",
+    "telephone": "23443002",
+    "telephoneE164": "+852 2344 3002",
+    "fax": null,
+    "addressEnglish": "FLAT E, 8/F., PHASE 1,KWUN TONG INDUSTRIAL CENTRE,472-484 KWUN TONG ROAD, KWUN TONG",
+    "addressChinese": "九龍觀塘觀塘道472-484號觀塘工業中心第壹期八樓E座",
+    "district": "Kwun Tong",
+    "expiryDate": "2028-12-09",
+    "isActive": true,
+    "disciplinaryCount": 0,
+    "disciplinaryNotices": [],
+    "latitude": 22.31065,
+    "longitude": 114.228062,
+    "sourceUrl": "https://www.emsd.gov.hk/en/electricity_safety/registers/registered_electrical_contractors/index.html",
+    "scrapedAt": "2026-12-08T03:46:58Z"
+  }
+]

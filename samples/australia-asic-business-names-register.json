@@ -1,0 +1,20 @@
+[
+  {
+    "recordId": "company:000000019",
+    "register": "ASIC Companies",
+    "entityName": "MONAKA PTY LTD",
+    "formerName": "LOVINI HOLDINGS PTY LTD",
+    "abn": "89000000019",
+    "acn": "000000019",
+    "status": "Registered",
+    "isActive": true,
+    "registrationDate": "1990-01-08",
+    "cancellationOrDeregistrationDate": null,
+    "entityType": "Australian Proprietary Company (LMSH)",
+    "state": "NSW",
+    "stateRegistrationNumber": "46869041",
+    "abnLookupUrl": "https://abr.business.gov.au/ABN/View?abn=89000000019",
+    "sourceUrl": "https://data.gov.au/data/dataset/asic-companies",
+    "scrapedAt": "2026-12-08T03:51:50Z"
+  }
+]
