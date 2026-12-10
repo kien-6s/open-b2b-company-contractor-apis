@@ -1,0 +1,30 @@
+[
+  {
+    "recordId": "cik:0002169588",
+    "accessionNumber": "0002169588-26-000001",
+    "cik": "0002169588",
+    "companyName": "San Diego Angel Conference Fund VIII, LLC",
+    "formType": "D",
+    "filingDate": "2026-12-09",
+    "dateOfFirstSale": "2026-07-27",
+    "industryGroup": "Investing",
+    "entityType": "Limited Liability Company",
+    "yearIncorporated": "2026",
+    "revenueRange": "No Revenues",
+    "totalAmountSoldUsd": 346500.0,
+    "totalOfferingAmountUsd": 346500.0,
+    "investorCount": 46,
+    "phone": "+1 (818) 620-6764",
+    "executivesAndDirectors": [
+      "Neal Brandon Bloom (Managing Partner)"
+    ],
+    "signerName": "Neal Brandon Bloom",
+    "signerTitle": "Managing Partner",
+    "streetAddress": "5500 CAMPANILE DRIVE",
+    "city": "SAN DIEGO",
+    "stateOrCountry": "CA",
+    "zipCode": "92182",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2169588/000216958826000001/primary_doc.xml",
+    "scrapedAt": "2026-12-10T04:10:32Z"
+  }
+]

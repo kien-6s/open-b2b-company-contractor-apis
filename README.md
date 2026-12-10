@@ -1,6 +1,6 @@
-# Open B2B Corporate, Contractor & Regulatory Data APIs (US · UK · EU · Australia · Canada · Hong Kong)
+# Open B2B Corporate, Startup Funding, Visa Sponsor & Contractor Data APIs (US · UK · EU · Australia · Canada · Hong Kong)
 
-A curated suite of **15 zero-key, schema-validated B2B Open Data APIs and MCP-ready Apify Actors** covering **15+ million registered companies, licensed trade & engineering contractors (with business phone numbers), financial & tax licensees, medical device manufacturers, food/cosmetic safety alerts, and fleet recalls** across the **United States, United Kingdom, European Union (Czech Republic, Slovakia, Latvia), Australia, Canada, and Hong Kong**.
+A curated suite of **20 zero-key, schema-validated B2B Open Data APIs and MCP-ready Apify Actors** covering **15+ million registered companies, newly funded US startups (SEC Form D with founder phone numbers), licensed visa sponsor employers (UK, Netherlands, Canada), trade & engineering contractors (with business phone numbers), financial & tax licensees, and regulatory alerts** across the **United States, United Kingdom, European Union (Spain, Netherlands, Czech Republic, Slovakia, Latvia), Australia, Canada, and Hong Kong**.
 
 Every connector runs directly on official government open-data endpoints with **clean JSON/CSV schemas, primary-key deduplication, and zero external API key setup**.
 
@@ -9,10 +9,20 @@ Every connector runs directly on official government open-data endpoints with **
 ## Directory of Live B2B Connectors & Sample Datasets
 
 
+### Startup Funding & Visa Sponsor Employers
+
+| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| :--- | :--- | :--- | :--- | :--- |
+| **[US SEC Form D Startup Funding & Founder Phone Leads](https://apify.com/glinty_fretwork/sec-form-d-startup-funding-leads)** | United States | Newly funded US startups (SEC Form D), exact USD raised, CEO/founder names & direct +1 phone numbers | `US Public Domain` | [`sec-form-d-startup-funding-leads.json`](./samples/sec-form-d-startup-funding-leads.json) |
+| **[UK Licensed Visa Sponsors & Skilled Worker Register](https://apify.com/glinty_fretwork/uk-visa-sponsors-daily-register)** | United Kingdom | 125,000+ UK Home Office licensed Skilled Worker & Temporary Worker visa sponsor companies | `UK OGL v3.0` | [`uk-visa-sponsors-daily-register.json`](./samples/uk-visa-sponsors-daily-register.json) |
+| **[Netherlands IND Recognised Visa Sponsors & KvK Scraper](https://apify.com/glinty_fretwork/netherlands-ind-visa-sponsors-register)** | Netherlands (EU) | 13,100+ Dutch IND recognised Highly Skilled Migrant (Kennismigrant) sponsors with KvK numbers | `Dutch Open Data` | [`netherlands-ind-visa-sponsors-register.json`](./samples/netherlands-ind-visa-sponsors-register.json) |
+| **[Canada Positive LMIA Employers & Visa Sponsors Scraper](https://apify.com/glinty_fretwork/canada-lmia-work-permit-sponsors)** | Canada | Approved Canadian Positive LMIA employers by province, NOC 2021 occupation & wage stream | `Canada OGL` | [`canada-lmia-work-permit-sponsors.json`](./samples/canada-lmia-work-permit-sponsors.json) |
+
 ### Corporate & KYB Registries
 
 | API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
+| **[Spain BORME New Companies, Directors & Registry Scraper](https://apify.com/glinty_fretwork/spain-borme-new-companies-gazette)** | Spain (EU) | Daily newly incorporated Spanish companies (S.L./S.A.), appointed directors, EUR capital & addresses | `BOE Open Data` | [`spain-borme-new-companies-gazette.json`](./samples/spain-borme-new-companies-gazette.json) |
 | **[Australia ASIC Business Names & Companies Register Scraper](https://apify.com/glinty_fretwork/australia-asic-business-names-register)** | Australia | 7.77M+ Australian business names & registered ACN companies | `CC-BY 3.0 AU` | [`australia-asic-business-names-register.json`](./samples/australia-asic-business-names-register.json) |
 | **[Australia ASIC AFSL, Credit & Auditors Register Scraper](https://apify.com/glinty_fretwork/australia-asic-financial-licensees)** | Australia | 14,460+ AFSL financial licensees, credit providers, auditors & liquidators | `CC-BY 3.0 AU` | [`australia-asic-financial-licensees.json`](./samples/australia-asic-financial-licensees.json) |
 | **[Australia Tax Practitioners & Accounting Firms Register Scraper](https://apify.com/glinty_fretwork/australia-tax-practitioners-register)** | Australia | Registered Australian tax agents & BAS practitioner firms | `CC-BY 3.0 AU` | [`australia-tax-practitioners-register.json`](./samples/australia-tax-practitioners-register.json) |
