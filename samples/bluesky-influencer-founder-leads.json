@@ -1,0 +1,27 @@
+[
+  {
+    "recordId": "did:plc:...",
+    "handle": "founder.example.io",
+    "displayName": "Alex — Founder @ Example.io",
+    "isVerifiedCustomDomain": true,
+    "verifiedDomain": "founder.example.io",
+    "followersCount": 4820,
+    "followsCount": 610,
+    "postsCount": 945,
+    "followerToFollowingRatio": 7.9,
+    "avgLikesRecent": 34.2,
+    "avgRepostsRecent": 6.4,
+    "contactEmails": [
+      "alex@example.io"
+    ],
+    "websiteUrls": [
+      "https://founder.example.io"
+    ],
+    "socialLinks": [
+      "https://github.com/alex",
+      "https://www.linkedin.com/in/alex"
+    ],
+    "profileUrl": "https://bsky.app/profile/founder.example.io",
+    "scrapedAt": "2026-12-12T05:30:00Z"
+  }
+]

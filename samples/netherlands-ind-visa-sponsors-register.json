@@ -1,15 +1,15 @@
 [
   {
-    "recordId": "kvk:16051874",
-    "organisationName": "\"Aa-Dee\" Machinefabriek en Staalbouw Nederland B.V.",
-    "kvkNumber": "16051874",
-    "legalForm": "B.V.",
+    "recordId": "kvk:27314236",
+    "organisationName": "Adyen N.V.",
+    "kvkNumber": "27314236",
+    "legalForm": "N.V.",
     "canSponsorHighlySkilledMigrants": true,
     "sponsorCategories": [
       "Regular Labour & Highly Skilled Migrants"
     ],
-    "kvkSearchUrl": "https://www.kvk.nl/zoeken/?source=all&q=16051874",
+    "kvkSearchUrl": "https://www.kvk.nl/zoeken/?source=all&q=27314236",
     "sourceUrl": "https://ind.nl/en/public-register-recognised-sponsors/public-register-regular-labour-and-highly-skilled-migrants",
-    "scrapedAt": "2026-12-10T04:10:46Z"
+    "scrapedAt": "2026-12-10T04:05:00Z"
   }
 ]

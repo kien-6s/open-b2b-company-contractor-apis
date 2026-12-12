@@ -1,0 +1,30 @@
+[
+  {
+    "recordId": "podcast:549899114",
+    "podcastId": "549899114",
+    "podcastName": "Social Media Marketing Podcast",
+    "hostOrPublisher": "Michael Stelzner, Social Media Examiner",
+    "rssOwnerName": "Social Media Examiner",
+    "primaryEmail": "mike@socialmediaexaminer.com",
+    "contactEmails": [
+      "mike@socialmediaexaminer.com"
+    ],
+    "primaryGenre": "Marketing",
+    "genres": [
+      "Marketing",
+      "Business"
+    ],
+    "episodeCount": 300,
+    "latestEpisodeDate": "2026-12-10T10:00:00Z",
+    "latestEpisodeTitle": "Instagram Algorithm Shifts for Brands",
+    "country": "US",
+    "websiteUrl": "https://www.socialmediaexaminer.com",
+    "socialLinks": [
+      "https://www.instagram.com/smexaminer",
+      "https://www.youtube.com/@SocialMediaExaminer"
+    ],
+    "rssFeedUrl": "https://socialmediaexaminer.libsyn.com/rss",
+    "applePodcastUrl": "https://podcasts.apple.com/us/podcast/social-media-marketing-podcast/id549899114",
+    "scrapedAt": "2026-12-12T05:25:00Z"
+  }
+]

@@ -1,17 +1,28 @@
-# Open B2B Corporate, Startup Funding, Visa Sponsor & Contractor Data APIs (US · UK · EU · Australia · Canada · Hong Kong)
+# Open B2B Social Contact, Creator, Startup Funding, Visa Sponsor & Corporate Data APIs (25 Connectors)
 
-A curated suite of **20 zero-key, schema-validated B2B Open Data APIs and MCP-ready Apify Actors** covering **15+ million registered companies, newly funded US startups (SEC Form D with founder phone numbers), licensed visa sponsor employers (UK, Netherlands, Canada), trade & engineering contractors (with business phone numbers), financial & tax licensees, and regulatory alerts** across the **United States, United Kingdom, European Union (Spain, Netherlands, Czech Republic, Slovakia, Latvia), Australia, Canada, and Hong Kong**.
-
-Every connector runs directly on official government open-data endpoints with **clean JSON/CSV schemas, primary-key deduplication, and zero external API key setup**.
+A curated suite of **25 zero-key, schema-validated B2B Lead Generation, Social Media Contact Enrichment, Creator Outreach, and Government Open Data APIs** (MCP-ready Apify Actors) covering:
+- **Social Media, Podcast & SaaS Founder Leads:** Company Website → TikTok, Instagram, Facebook, X/Twitter, Threads, LinkedIn, YouTube & Email/Phone Enrichment; Apple Podcasts Direct Sponsor Emails; Bluesky Influencers & DNS-Verified Domain Founders (`@company.com`); 60,000+ WordPress Plugin/SaaS Vendors; and 3M+ npm / AI / MCP Package Maintainer Emails.
+- **Startup Fundraising & Visa Sponsors:** Newly funded US startups (SEC Form D with CEO/founder phone numbers) and licensed visa sponsor employers across the UK (125K+), Netherlands (13.1K+), and Canada (LMIA).
+- **15M+ Corporate, KYB, Contractor & Regulatory Records:** Official business & licensed trade registries across the US, UK, EU (Spain, Netherlands, Czech Republic, Slovakia, Latvia), Australia, Canada, and Hong Kong.
 
 ---
 
-## Directory of Live B2B Connectors & Sample Datasets
+## Directory of Live B2B & Creator Connectors (25 APIs & Sample Datasets)
 
+
+### Social Media, Creator, Podcast & SaaS Founder Leads
+
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Website to TikTok, Instagram, FB, X & Contact Email Finder](https://apify.com/glinty_fretwork/website-social-media-contact-finder)** | Global Web | Extract TikTok, Instagram, Facebook, X/Twitter, Threads, LinkedIn, YouTube, Bluesky, GitHub & contact emails/phones from company domains | `Public Web / robots.txt` | [`website-social-media-contact-finder.json`](./samples/website-social-media-contact-finder.json) |
+| **[Apple Podcasts Show, Host & Sponsor Contact Email Finder](https://apify.com/glinty_fretwork/apple-podcasts-sponsor-email-finder)** | Global (US/UK/EU/AU/CA) | Find active podcasts, host names, episode velocity, social handles & direct RSS sponsorship emails (~84–90% email hit rate) | `Apple Podcasts API + Public RSS` | [`apple-podcasts-sponsor-email-finder.json`](./samples/apple-podcasts-sponsor-email-finder.json) |
+| **[Bluesky Influencer, Creator & Verified Domain Leads Finder](https://apify.com/glinty_fretwork/bluesky-influencer-founder-leads)** | Global Social | Find Bluesky influencers, journalists & DNS-verified custom-domain founders (@company.com) with follower ratios, bio emails & post engagement | `AT Protocol Public API` | [`bluesky-influencer-founder-leads.json`](./samples/bluesky-influencer-founder-leads.json) |
+| **[WordPress Plugin & SaaS Founders Market Intelligence API](https://apify.com/glinty_fretwork/wordpress-plugin-founders-intelligence)** | Global SaaS | 60,000+ WordPress & WooCommerce software products with active installs, review scores, days idle (M&A scouting) & commercial websites | `WordPress.org Public API` | [`wordpress-plugin-founders-intelligence.json`](./samples/wordpress-plugin-founders-intelligence.json) |
+| **[npm Package Maintainers, AI Founders & Developer Email Leads](https://apify.com/glinty_fretwork/npm-package-maintainers-lead-finder)** | Global DevTools & AI | 3M+ npm / AI / MCP packages with direct non-noreply maintainer & founder emails, 30-day downloads, GitHub repos & company sites | `npm Registry Public API` | [`npm-package-maintainers-lead-finder.json`](./samples/npm-package-maintainers-lead-finder.json) |
 
 ### Startup Funding & Visa Sponsor Employers
 
-| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
 | **[US SEC Form D Startup Funding & Founder Phone Leads](https://apify.com/glinty_fretwork/sec-form-d-startup-funding-leads)** | United States | Newly funded US startups (SEC Form D), exact USD raised, CEO/founder names & direct +1 phone numbers | `US Public Domain` | [`sec-form-d-startup-funding-leads.json`](./samples/sec-form-d-startup-funding-leads.json) |
 | **[UK Licensed Visa Sponsors & Skilled Worker Register](https://apify.com/glinty_fretwork/uk-visa-sponsors-daily-register)** | United Kingdom | 125,000+ UK Home Office licensed Skilled Worker & Temporary Worker visa sponsor companies | `UK OGL v3.0` | [`uk-visa-sponsors-daily-register.json`](./samples/uk-visa-sponsors-daily-register.json) |
@@ -20,7 +31,7 @@ Every connector runs directly on official government open-data endpoints with **
 
 ### Corporate & KYB Registries
 
-| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Spain BORME New Companies, Directors & Registry Scraper](https://apify.com/glinty_fretwork/spain-borme-new-companies-gazette)** | Spain (EU) | Daily newly incorporated Spanish companies (S.L./S.A.), appointed directors, EUR capital & addresses | `BOE Open Data` | [`spain-borme-new-companies-gazette.json`](./samples/spain-borme-new-companies-gazette.json) |
 | **[Australia ASIC Business Names & Companies Register Scraper](https://apify.com/glinty_fretwork/australia-asic-business-names-register)** | Australia | 7.77M+ Australian business names & registered ACN companies | `CC-BY 3.0 AU` | [`australia-asic-business-names-register.json`](./samples/australia-asic-business-names-register.json) |
@@ -32,7 +43,7 @@ Every connector runs directly on official government open-data endpoints with **
 
 ### Contractors & B2B Lead Directories
 
-| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Hong Kong Registered Contractors & Phone Leads Scraper](https://apify.com/glinty_fretwork/hong-kong-registered-contractors-directory)** | Hong Kong | 14,790+ EMSD electrical, lift & escalator contractors with +852 phone numbers | `DATA.GOV.HK Open Data` | [`hong-kong-registered-contractors-directory.json`](./samples/hong-kong-registered-contractors-directory.json) |
 | **[Australia QBCC Licensed Building & Trade Contractors Scraper](https://apify.com/glinty_fretwork/australia-qbcc-building-contractors)** | Australia | 195,000+ licensed building, plumbing, fire & mechanical contractors | `CC-BY 4.0` | [`australia-qbcc-building-contractors.json`](./samples/australia-qbcc-building-contractors.json) |
@@ -40,7 +51,7 @@ Every connector runs directly on official government open-data endpoints with **
 
 ### FDA, Pharma & Agrochemical Compliance
 
-| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
 | **[US FDA Medical Device Manufacturers & Establishments Scraper](https://apify.com/glinty_fretwork/fda-medical-device-manufacturers)** | United States | US FDA registered medical device manufacturers & global facilities | `CC0 1.0` | [`fda-medical-device-manufacturers.json`](./samples/fda-medical-device-manufacturers.json) |
 | **[US FDA Cosmetics Adverse Events & MoCRA Safety Scraper](https://apify.com/glinty_fretwork/fda-cosmetics-adverse-events)** | United States | 85,500+ US FDA MoCRA cosmetic & personal care adverse event reports | `CC0 1.0` | [`fda-cosmetics-adverse-events.json`](./samples/fda-cosmetics-adverse-events.json) |
@@ -48,7 +59,7 @@ Every connector runs directly on official government open-data endpoints with **
 
 ### Environmental, Food & Fleet Safety
 
-| API / Apify Actor | Jurisdiction | Coverage & B2B Fields | Open License | Sample JSON |
+| API / Apify Actor | Coverage / Scope | Key B2B & Creator Fields | Source / Policy | Sample JSON |
 | :--- | :--- | :--- | :--- | :--- |
 | **[UK Environment Agency Public Registers & Permits Scraper](https://apify.com/glinty_fretwork/uk-environment-agency-registers)** | United Kingdom | UK Environment Agency waste carriers, industrial permits & discharges | `UK OGL v3.0` | [`uk-environment-agency-registers.json`](./samples/uk-environment-agency-registers.json) |
 | **[UK FSA Food Safety, Pathogen & Allergen Recalls Scraper](https://apify.com/glinty_fretwork/uk-fsa-food-safety-recalls)** | United Kingdom | Official UK Food Standards Agency allergy & pathogen recall alerts | `UK OGL v3.0` | [`uk-fsa-food-safety-recalls.json`](./samples/uk-fsa-food-safety-recalls.json) |
@@ -58,43 +69,41 @@ Every connector runs directly on official government open-data endpoints with **
 
 ## Quick Integration (Python, REST API, n8n / Make & AI Agents / MCP)
 
-### 1. Run via Python (`apify-client`)
+### 1. Enrich Company Websites with TikTok, Instagram, FB, X & Emails (`apify-client`)
 
 ```python
 from apify_client import ApifyClient
 
 client = ApifyClient("YOUR_APIFY_API_TOKEN")
 
-# Example: Pull Hong Kong Registered Electrical Contractors with +852 phone numbers
-run = client.actor("glinty_fretwork/hong-kong-registered-contractors-directory").call(
+run = client.actor("glinty_fretwork/website-social-media-contact-finder").call(
     run_input={
-        "contractorType": "electrical",
-        "district": "Kwun Tong",
-        "requirePhone": True,
-        "maxItems": 100,
+        "domains": ["supabase.com", "vercel.com", "posthog.com", "cal.com"],
+        "scanContactPages": True,
+        "maxItems": 25,
     }
 )
 
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(item["englishName"], item["telephoneE164"], item["addressEnglish"])
+    print(item["domain"], item["emails"], item["xTwitter"], item["linkedin"], item["tiktok"])
 ```
 
 ### 2. Run via Direct HTTP REST Endpoint (cURL / n8n / Make.com)
 
 ```bash
-curl -X POST "https://api.apify.com/v2/acts/glinty_fretwork~czech-ares-company-registry/run-sync-get-dataset-items?token=YOUR_APIFY_API_TOKEN" \
+curl -X POST "https://api.apify.com/v2/acts/glinty_fretwork~apple-podcasts-sponsor-email-finder/run-sync-get-dataset-items?token=YOUR_APIFY_API_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"query": "Praha", "legalForm": "112", "vatPayersOnly": true, "maxItems": 50}'
+  -d '{"query": "saas", "country": "US", "requireEmail": true, "maxItems": 25}'
 ```
 
 ### 3. Connect to Claude Desktop, Cursor, or AI Agents (Apify MCP Server)
 
-All 15 Actors publish strict v1 Input, Output, and Dataset JSON Schemas and can be invoked directly as tools through `https://mcp.apify.com`.
+All 25 Actors publish strict v1 Input, Output, and Dataset JSON Schemas and can be invoked directly as tools through `https://mcp.apify.com`.
 
 ---
 
 ## Data Licensing & Compliance
 
-All connectors exclusively index public government open-data registers published under commercial-friendly open licenses (**CC0 1.0 Public Domain**, **UK Open Government Licence v3.0**, **Open Government Licence — Canada**, **Creative Commons Attribution 3.0 / 4.0**, **Czech Open Data Act No. 106/1999 Coll.**, and **DATA.GOV.HK Open Data Terms**). Please retain attribution to the respective public agencies as documented on each Actor's page.
+All connectors exclusively index public APIs, `robots.txt`-compliant public company websites, and government open-data registers published under commercial-friendly terms (**AT Protocol Public API**, **WordPress.org & npm Public Registry APIs**, **CC0 1.0 Public Domain**, **UK Open Government Licence v3.0**, **Open Government Licence — Canada**, **Creative Commons Attribution 3.0 / 4.0**, **Czech Open Data Act No. 106/1999 Coll.**, and **DATA.GOV.HK Open Data Terms**).
 
 * Publisher Profile: [https://apify.com/glinty_fretwork](https://apify.com/glinty_fretwork)

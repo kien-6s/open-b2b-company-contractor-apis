@@ -1,0 +1,24 @@
+[
+  {
+    "recordId": "wp-plugin:woocommerce",
+    "slug": "woocommerce",
+    "pluginName": "WooCommerce",
+    "version": "9.5.1",
+    "authorName": "Automattic",
+    "authorProfileUrl": "https://profiles.wordpress.org/automattic/",
+    "externalHomepage": "https://woocommerce.com/",
+    "activeInstalls": 7000000,
+    "totalDownloads": 345000000,
+    "starRating": 4.5,
+    "ratingCount": 4420,
+    "supportThreadsTotal": 180,
+    "supportThreadsResolved": 152,
+    "supportResolutionPct": 84.4,
+    "lastUpdatedDate": "2026-12-05",
+    "daysSinceLastUpdate": 7,
+    "testedUpToWp": "6.7",
+    "requiresPhp": "7.4",
+    "wordpressPluginUrl": "https://wordpress.org/plugins/woocommerce/",
+    "scrapedAt": "2026-12-12T05:35:00Z"
+  }
+]

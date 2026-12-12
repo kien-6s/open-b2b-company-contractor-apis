@@ -1,79 +1,17 @@
 [
   {
-    "recordId": "uk-sponsor:180 STUDIOS SOFTWARE (UK) LIMITED:LONDON",
-    "organisationName": "180 Studios Software (UK) Limited",
-    "townCity": "London",
-    "county": "West Midlands",
+    "recordId": "uk-sponsor:ALT:GLASGOW",
+    "organisationName": "ALT",
+    "townCity": "Glasgow",
+    "county": null,
     "sponsorRating": "Worker (A rating)",
     "canSponsorSkilledWorker": true,
     "visaRoutes": [
       "Skilled Worker"
     ],
-    "registerSnapshotDate": "2026-12-09",
-    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=180+Studios+Software+%28UK%29+Limited",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
-    "scrapedAt": "2026-12-10T04:11:12Z"
-  },
-  {
-    "recordId": "uk-sponsor:ACE SOFTWARE SOLUTIONS LTD:LONDON",
-    "organisationName": "Ace Software Solutions Ltd",
-    "townCity": "London",
-    "county": "London",
-    "sponsorRating": "Worker (A rating)",
-    "canSponsorSkilledWorker": true,
-    "visaRoutes": [
-      "Skilled Worker"
-    ],
-    "registerSnapshotDate": "2026-12-09",
-    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=Ace+Software+Solutions+Ltd",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
-    "scrapedAt": "2026-12-10T04:11:12Z"
-  },
-  {
-    "recordId": "uk-sponsor:ACUVATE SOFTWARE LIMITED:LONDON",
-    "organisationName": "Acuvate Software Limited",
-    "townCity": "London",
-    "county": "Essex",
-    "sponsorRating": "Worker (A rating)",
-    "canSponsorSkilledWorker": true,
-    "visaRoutes": [
-      "Global Business Mobility: Senior or Specialist Worker",
-      "Skilled Worker"
-    ],
-    "registerSnapshotDate": "2026-12-09",
-    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=Acuvate+Software+Limited",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
-    "scrapedAt": "2026-12-10T04:11:12Z"
-  },
-  {
-    "recordId": "uk-sponsor:AGILIO SOFTWARE BIDCO LTD.:SHEFFIELD",
-    "organisationName": "Agilio Software Bidco Ltd.",
-    "townCity": "Sheffield",
-    "county": "London",
-    "sponsorRating": "Worker (A rating)",
-    "canSponsorSkilledWorker": true,
-    "visaRoutes": [
-      "Skilled Worker",
-      "Global Business Mobility: Senior or Specialist Worker"
-    ],
-    "registerSnapshotDate": "2026-12-09",
-    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=Agilio+Software+Bidco+Ltd.",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
-    "scrapedAt": "2026-12-10T04:11:12Z"
-  },
-  {
-    "recordId": "uk-sponsor:AKERON SOFTWARE UK LTD:LONDON",
-    "organisationName": "Akeron Software UK Ltd",
-    "townCity": "London",
-    "county": "West Yorkshire",
-    "sponsorRating": "Worker (A rating)",
-    "canSponsorSkilledWorker": true,
-    "visaRoutes": [
-      "Skilled Worker"
-    ],
-    "registerSnapshotDate": "2026-12-09",
-    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=Akeron+Software+UK+Ltd",
-    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
-    "scrapedAt": "2026-12-10T04:11:12Z"
+    "registerSnapshotDate": "2026-12-10",
+    "companiesHouseSearchUrl": "https://find-and-update.company-information.service.gov.uk/search/companies?q=ALT",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b1a9b1c03ce23c9c0f8b36d/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-10.csv",
+    "scrapedAt": "2026-12-10T23:29:13Z"
   }
 ]

@@ -1,0 +1,41 @@
+[
+  {
+    "recordId": "domain:supabase.com",
+    "domain": "supabase.com",
+    "websiteUrl": "https://supabase.com/",
+    "companyTitle": "Supabase | The Postgres Development Platform.",
+    "emails": [],
+    "phones": [],
+    "tiktok": [],
+    "instagram": [],
+    "facebook": [],
+    "xTwitter": [
+      "https://x.com/supabase"
+    ],
+    "threads": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/supabase"
+    ],
+    "youtube": [
+      "https://www.youtube.com/@Supabase"
+    ],
+    "bluesky": [],
+    "github": [
+      "https://github.com/supabase"
+    ],
+    "discord": [
+      "https://discord.supabase.com"
+    ],
+    "socialPlatformsFound": [
+      "xTwitter",
+      "linkedin",
+      "youtube",
+      "github"
+    ],
+    "socialCount": 4,
+    "contactPagesScanned": [
+      "https://supabase.com/"
+    ],
+    "scrapedAt": "2026-12-12T05:20:00Z"
+  }
+]
